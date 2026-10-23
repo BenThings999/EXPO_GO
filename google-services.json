@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "845202899279",
+    "project_id": "fierce-7268c",
+    "storage_bucket": "fierce-7268c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:845202899279:android:b37d0ded9eb88966a2453a",
+        "android_client_info": {
+          "package_name": "com.fierce2026steam.bfpfierce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAN1r2tH0_be4TqmtGDkSNSyc1f0FljvU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
