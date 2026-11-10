@@ -1,7 +1,7 @@
 import { createElement } from 'react';
 import { StyleSheet, View } from 'react-native';
 
-const WEBSITE_URL = 'https://upsetly-nonspurious-elaina.ngrok-free.dev/FIERCE_APP-Cron/index.php';
+const WEBSITE_URL = 'https://bfp-fierce.site';
 
 export function YoutubeViewer() {
   return (
